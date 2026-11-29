@@ -1,5 +1,9 @@
 # Deno Development Skills
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/denoland/skills/version.svg)](https://yarkr.com/arks/denoland/skills)
+<!-- yarkr:badges:end -->
+
 Modern Deno development knowledge for AI coding assistants. These skills teach
 your AI assistant how to build Deno applications using current best practices.
 
@@ -154,6 +158,40 @@ To enable Agent Skills in VS Code:
 For other AI coding assistants that support the Agent Skills specification, copy
 the skill directories from `skills/` to your platform's skills directory. Check
 your platform's documentation for the correct location.
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/denoland/skills) as the ark [denoland/skills](https://yarkr.com/arks/denoland/skills), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync denoland/skills
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:denoland/skills/deno
+npx yarkr-cli add skill:denoland/skills/deno-deploy
+npx yarkr-cli add skill:denoland/skills/deno-frontend
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add denoland/skills
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/denoland/skills`.
+<!-- yarkr:install:end -->
 
 ## Usage
 
